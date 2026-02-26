@@ -1,38 +1,39 @@
-# Financial Document Analyzer - Debug Assignment
+# Financial Document Analyzer – Wingify Debug Assignment
 
-## Project Overview
-A comprehensive financial document analysis system that processes corporate reports, financial statements, and investment documents using AI-powered analysis agents.
+## Overview
+This project was provided as part of Wingify (VWO) Generative AI Internship Debug Assignment.
 
-## Getting Started
+The task was to debug and fix a broken financial document analyzer built using CrewAI and FastAPI.
 
-### Install Required Libraries
-```sh
-pip install -r requirement.txt
-```
+I have successfully fixed the issues and made the system fully functional.
 
-### Sample Document
-The system analyzes financial documents like Tesla's Q2 2025 financial update.
+## Bugs Fixed
+- Fixed server not starting issues
+- Fixed import and dependency errors
+- Fixed CrewAI agent execution issues
+- Fixed file reading and processing bugs
+- Removed API key from repository and secured environment variables
+- Cleaned and structured code
 
-**To add Tesla's financial document:**
-1. Download the Tesla Q2 2025 update from: https://www.tesla.com/sites/default/files/downloads/TSLA-Q2-2025-Update.pdf
-2. Save it as `data/sample.pdf` in the project directory
-3. Or upload any financial PDF through the API endpoint
+## Setup Instructions
 
-**Note:** Current `data/sample.pdf` is a placeholder - replace with actual Tesla financial document for proper testing.
+1. Clone repository  
+git clone https://github.com/navneet808/financial-document-analyzer
 
-# You're All Not Set!
-🐛 **Debug Mode Activated!** The project has bugs waiting to be squashed - your mission is to fix them and bring it to life.
+2. Install dependencies  
+pip install -r requirements.txt
 
-## Debugging Instructions
+3. Run server  
+uvicorn main:app --reload
 
-1. **Identify the Bug**: Carefully read the code in each file and understand the expected behavior. There is a bug in each line of code. So be careful.
-2. **Fix the Bug**: Implement the necessary changes to fix the bug.
-3. **Test the Fix**: Run the project and verify that the bug is resolved.
-4. **Repeat**: Continue this process until all bugs are fixed.
+4. Open API docs  
+http://127.0.0.1:8000/docs
 
-## Expected Features
-- Upload financial documents (PDF format)
-- AI-powered financial analysis
-- Investment recommendations
-- Risk assessment
-- Market insights
+Upload document and analyze.
+
+## API Endpoint
+POST /analyze  
+Upload financial file and get analysis.
+
+## Tech Used
+Python, FastAPI, CrewAI
